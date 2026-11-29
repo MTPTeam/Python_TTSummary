@@ -311,7 +311,7 @@ YARDS = {
    'Beenleigh':     {'capacity': 8,   'qr_only': True,   'yards': ['BNHS'],               'sector': 1},
    'Clapham':       {'capacity': 15,  'yards': ['CPM'],                'sector': 1},
    'Ormeau':        {'capacity': 20,  'yards': ['ORMS'],               'sector': 1},
-   'Beerwah South': {'capacity': 8,   'ngr_only': True,  'yards': ['BWHS'],               'sector': 1},
+   'Beerwah South': {'capacity': 8,   'ngr_only': True,  'yards': ['BWHS','BWSS'],        'sector': 1},
    'Mayne East':    {'capacity': 17,  'yards': ['MES'],                'sector': 1},
     # Not yet online
    'Birtinya':      {'capacity': None, 'yards': ['BIRS'], 'sector': 1},
